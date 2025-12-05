@@ -1,0 +1,66 @@
+:root {
+  /* Retro Windows 95 color palette */
+  --color-gray-light: #c0c0c0;
+  --color-gray-medium: #808080;
+  --color-gray-dark: #404040;
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-blue: #000080;
+  --color-blue-light: #0000ff;
+  --color-teal: #008080;
+  
+  /* Window chrome colors */
+  --color-title-bar: #000080;
+  --color-title-bar-inactive: #808080;
+  --color-button-face: #c0c0c0;
+  --color-button-shadow: #808080;
+  --color-button-dark-shadow: #000000;
+  --color-button-light: #dfdfdf;
+  --color-button-highlight: #ffffff;
+  
+  /* Scrollbar colors */
+  --color-scrollbar-face: #c0c0c0;
+  --color-scrollbar-track: #808080;
+  --color-scrollbar-arrow: #000000;
+  
+  /* Pixel fonts */
+  --font-primary: 'MS Sans Serif', 'Tahoma', 'Arial', sans-serif;
+  --font-comic: 'Comic Sans MS', 'Comic Sans', cursive;
+  
+  /* Spacing and sizing */
+  --border-width: 2px;
+  --window-padding: 2px;
+  --button-padding: 4px 12px;
+  
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: var(--font-primary);
+  background: repeating-linear-gradient(
+    45deg,
+    #c0c0c0 0px,
+    #c0c0c0 2px,
+    #b0b0b0 2px,
+    #b0b0b0 4px
+  );
+  color: var(--color-black);
+  image-rendering: -moz-crisp-edges;
+  image-rendering: pixelated;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}

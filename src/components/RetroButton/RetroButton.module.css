@@ -1,0 +1,44 @@
+.retroButton {
+  font-family: var(--font-primary);
+  font-size: 11px;
+  padding: var(--button-padding);
+  background-color: var(--color-button-face);
+  border: none;
+  cursor: pointer;
+  position: relative;
+  min-width: 75px;
+  min-height: 23px;
+  
+  /* 3D beveled border effect - unpressed state */
+  box-shadow: 
+    inset -1px -1px 0px var(--color-button-dark-shadow),
+    inset 1px 1px 0px var(--color-button-highlight),
+    inset -2px -2px 0px var(--color-button-shadow),
+    inset 2px 2px 0px var(--color-button-light);
+}
+
+.retroButton:hover {
+  background-color: var(--color-button-light);
+}
+
+.retroButton:active {
+  /* Pressed state - inverted shadows */
+  box-shadow: 
+    inset 1px 1px 0px var(--color-button-dark-shadow),
+    inset -1px -1px 0px var(--color-button-highlight),
+    inset 2px 2px 0px var(--color-button-shadow),
+    inset -2px -2px 0px var(--color-button-light);
+  padding: calc(var(--button-padding) + 1px) calc(var(--button-padding) - 1px) calc(var(--button-padding) - 1px) calc(var(--button-padding) + 1px);
+}
+
+.retroButton:disabled {
+  color: var(--color-button-shadow);
+  cursor: not-allowed;
+  background-color: var(--color-button-face);
+}
+
+.retroButton.primary {
+  font-weight: bold;
+  border: 1px dotted var(--color-black);
+  border-offset: -4px;
+}

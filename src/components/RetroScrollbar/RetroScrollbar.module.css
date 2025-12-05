@@ -1,0 +1,100 @@
+.scrollContainer {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+}
+
+.scrollContent {
+  overflow-y: scroll;
+  overflow-x: hidden;
+  height: 100%;
+  width: calc(100% + 20px);
+  padding-right: 20px;
+  
+  /* Hide default scrollbar */
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.scrollContent::-webkit-scrollbar {
+  display: none;
+}
+
+.customScrollbar {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 16px;
+  height: 100%;
+  background-color: var(--color-scrollbar-track);
+  display: flex;
+  flex-direction: column;
+  user-select: none;
+}
+
+.scrollArrow {
+  width: 16px;
+  height: 16px;
+  background-color: var(--color-button-face);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  flex-shrink: 0;
+  
+  /* 3D button effect */
+  box-shadow: 
+    inset -1px -1px 0px var(--color-button-dark-shadow),
+    inset 1px 1px 0px var(--color-button-highlight),
+    inset -2px -2px 0px var(--color-button-shadow),
+    inset 2px 2px 0px var(--color-button-light);
+}
+
+.scrollArrow:hover {
+  background-color: var(--color-button-light);
+}
+
+.scrollArrow:active {
+  box-shadow: 
+    inset 1px 1px 0px var(--color-button-dark-shadow),
+    inset -1px -1px 0px var(--color-button-highlight);
+}
+
+.scrollTrack {
+  flex: 1;
+  position: relative;
+  background-color: var(--color-scrollbar-track);
+  background-image: 
+    repeating-linear-gradient(
+      45deg,
+      transparent,
+      transparent 2px,
+      rgba(0, 0, 0, 0.1) 2px,
+      rgba(0, 0, 0, 0.1) 4px
+    );
+}
+
+.scrollThumb {
+  position: absolute;
+  width: 100%;
+  background-color: var(--color-scrollbar-face);
+  cursor: pointer;
+  
+  /* 3D thumb effect */
+  box-shadow: 
+    inset -1px -1px 0px var(--color-button-dark-shadow),
+    inset 1px 1px 0px var(--color-button-highlight),
+    inset -2px -2px 0px var(--color-button-shadow),
+    inset 2px 2px 0px var(--color-button-light);
+}
+
+.scrollThumb:hover {
+  background-color: var(--color-button-light);
+}
+
+.scrollThumb:active {
+  background-color: var(--color-button-shadow);
+}

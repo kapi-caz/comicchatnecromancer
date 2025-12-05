@@ -1,0 +1,36 @@
+{
+  "name": "comicchatnecromancer",
+  "version": "1.0.0",
+  "description": "Create comics out of your chats!",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kapi-caz/comicchatnecromancer.git"
+  },
+  "keywords": [],
+  "author": "Your Name <your.email@example.com>",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/kapi-caz/comicchatnecromancer/issues"
+  },
+  "homepage": "https://github.com/kapi-caz/comicchatnecromancer#readme",
+  "dependencies": {
+    "next": "16.0.3",
+    "openai": "6.9.1",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "zod": "4.1.12"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "@types/react": "19.2.6",
+    "@types/react-dom": "19.2.3",
+    "typescript": "5.9.3"
+  }
+}

@@ -1,0 +1,89 @@
+.retroWindow {
+  position: absolute;
+  background-color: var(--color-button-face);
+  border: none;
+  display: flex;
+  flex-direction: column;
+  min-width: 200px;
+  min-height: 100px;
+  
+  /* 3D window border */
+  box-shadow: 
+    inset -1px -1px 0px var(--color-button-dark-shadow),
+    inset 1px 1px 0px var(--color-button-highlight),
+    inset -2px -2px 0px var(--color-button-shadow),
+    inset 2px 2px 0px var(--color-button-light);
+}
+
+.titleBar {
+  background: linear-gradient(to right, var(--color-title-bar), var(--color-blue-light));
+  color: var(--color-white);
+  padding: 2px 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: move;
+  user-select: none;
+  height: 18px;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.titleBar.inactive {
+  background: linear-gradient(to right, var(--color-title-bar-inactive), var(--color-gray-medium));
+}
+
+.titleText {
+  flex: 1;
+  padding-left: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.titleButtons {
+  display: flex;
+  gap: 2px;
+}
+
+.titleButton {
+  width: 16px;
+  height: 14px;
+  background-color: var(--color-button-face);
+  border: none;
+  cursor: pointer;
+  font-size: 9px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  
+  /* 3D button effect */
+  box-shadow: 
+    inset -1px -1px 0px var(--color-button-dark-shadow),
+    inset 1px 1px 0px var(--color-button-highlight),
+    inset -2px -2px 0px var(--color-button-shadow),
+    inset 2px 2px 0px var(--color-button-light);
+}
+
+.titleButton:hover {
+  background-color: var(--color-button-light);
+}
+
+.titleButton:active {
+  box-shadow: 
+    inset 1px 1px 0px var(--color-button-dark-shadow),
+    inset -1px -1px 0px var(--color-button-highlight);
+}
+
+.content {
+  flex: 1;
+  padding: var(--window-padding);
+  overflow: auto;
+  background-color: var(--color-button-face);
+}
+
+.dragging {
+  opacity: 0.8;
+}
